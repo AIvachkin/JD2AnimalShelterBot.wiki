@@ -49,7 +49,7 @@ _В данном разделе будет отображаться индиви
 
 #### Вид меню для приюта для собак
 
-![image](https://user-images.githubusercontent.com/102587052/210010908-f9719e11-b4fe-4b68-82f0-c0863f836ca6.png)
+> ![image](https://user-images.githubusercontent.com/102587052/210010908-f9719e11-b4fe-4b68-82f0-c0863f836ca6.png)
 
 #### Вид меню для приюта для кошек
 
